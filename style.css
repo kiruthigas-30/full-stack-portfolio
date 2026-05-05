@@ -1,0 +1,69 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    text-align: center;
+
+    /* Soft gradient background */
+    background: linear-gradient(135deg, #0f0f0f, #1a1a2e, #16213e);
+    color: #ffffff;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Headings */
+h1, h2 {
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Input styling */
+input {
+    padding: 12px;
+    margin: 8px;
+    border: none;
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    outline: none;
+
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+/* Button styling */
+button {
+    padding: 12px 20px;
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: white;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* Project cards (if you show projects) */
+.project {
+    margin: 15px auto;
+    padding: 15px;
+    width: 60%;
+
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+}

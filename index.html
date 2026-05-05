@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>✨ My Portfolio</h1>
+
+    <!-- Success message -->
+    <p id="msg" style="color: lightgreen; font-weight: bold;"></p>
+
+    <div id="projects"></div>
+
+    <h2>Add New Project</h2>
+
+    <input id="title" type="text" placeholder="Project Title">
+    <br>
+
+    <input id="desc" type="text" placeholder="Project Description">
+    <br>
+
+    <input id="link" type="text" placeholder="Project Link">
+    <br>
+
+    <button onclick="addProject()">Add Project</button>
+
+    <script>
+        function addProject() {
+            let title = document.getElementById("title").value;
+            let desc = document.getElementById("desc").value;
+            let link = document.getElementById("link").value;
+
+            if (title === "" || desc === "" || link === "") {
+                document.getElementById("msg").innerText = "⚠ Please fill all fields!";
+                document.getElementById("msg").style.color = "orange";
+                return;
+            }
+          let projectDiv = document.createElement("div");
+            projectDiv.className = "project";
+
+
+            
+
+            // Success message
+            document.getElementById("msg").innerText = "✅ Project added successfully!";
+            document.getElementById("msg").style.color = "lightgreen";
+
+            // clear inputs
+           
+
+            // message disappears after 2 seconds
+            setTimeout(() => {
+                document.getElementById("msg").innerText = "";
+            }, 2000);
+        }
+    </script>
+
+</body>
+</html>
